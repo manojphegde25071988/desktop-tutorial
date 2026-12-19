@@ -1,0 +1,27 @@
+[
+  {
+    "id": "mars-summary",
+    "prompt": "Summarize this in one sentence: Mars has polar ice caps made mostly of water ice and carbon dioxide ice. Scientists study the water ice to understand the planet's climate history.",
+    "expectedTerms": ["mars", "water ice"]
+  },
+  {
+    "id": "simple-math",
+    "prompt": "What is 19 multiplied by 23? Give the result and a brief calculation.",
+    "expectedTerms": ["437"]
+  },
+  {
+    "id": "sentiment",
+    "prompt": "Classify the sentiment and explain briefly: “The package arrived early, and the headphones fit perfectly.”",
+    "expectedTerms": ["positive", "early"]
+  },
+  {
+    "id": "fact-extraction",
+    "prompt": "Extract the person, quantity, and month from this sentence: “Mira ordered 3 notebooks in April.” Include all three facts in the answer.",
+    "expectedTerms": ["mira", "3", "april"]
+  },
+  {
+    "id": "priority",
+    "prompt": "A message says: “Please send the signed draft by 5 PM today; the review meeting is tomorrow morning.” State the deadline and whether it is urgent.",
+    "expectedTerms": ["5 pm", "urgent"]
+  }
+]

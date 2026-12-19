@@ -1,0 +1,122 @@
+:root {
+  color-scheme: light;
+  font: 14px/1.45 system-ui, sans-serif;
+  color: #172033;
+  background: #f7f8fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  margin: 0 auto;
+  padding: 18px;
+}
+
+.popup {
+  width: 380px;
+}
+
+.options main {
+  max-width: 620px;
+  padding: 28px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+h2 {
+  margin: 16px 0 6px;
+  font-size: 14px;
+}
+
+a {
+  color: #245cc5;
+}
+
+label,
+input,
+textarea,
+select {
+  display: block;
+  width: 100%;
+}
+
+label {
+  margin: 12px 0 4px;
+  font-weight: 600;
+}
+
+input,
+textarea,
+select {
+  border: 1px solid #c8ceda;
+  border-radius: 6px;
+  background: white;
+  color: inherit;
+  padding: 8px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin-top: 12px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #245cc5;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.schema-note,
+#status {
+  color: #4b5565;
+  font-size: 12px;
+}
+
+pre {
+  min-height: 34px;
+  max-height: 180px;
+  overflow: auto;
+  margin: 0;
+  padding: 9px;
+  border: 1px solid #d8dce5;
+  border-radius: 6px;
+  background: white;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+fieldset {
+  margin: 16px 0;
+  padding: 14px;
+  border: 1px solid #c8ceda;
+  border-radius: 8px;
+}
+
+legend {
+  font-weight: 700;
+}

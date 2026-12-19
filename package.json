@@ -1,0 +1,8 @@
+{
+  "name": "session-1-structured-ai-extension",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Structured AI Settings</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="options">
+    <main>
+      <h1>Provider settings</h1>
+      <p>Keys are stored in this Chrome profile's local extension storage. Do not share this profile.</p>
+      <form id="settings">
+        <fieldset>
+          <legend>Gemini Flash</legend>
+          <label for="geminiModel">Model ID</label>
+          <input id="geminiModel" name="geminiModel" value="gemini-2.5-flash" required>
+          <label for="geminiApiKey">API key</label>
+          <input id="geminiApiKey" name="geminiApiKey" type="password" autocomplete="off">
+        </fieldset>
+        <fieldset>
+          <legend>Claude Haiku</legend>
+          <label for="anthropicModel">Model ID</label>
+          <input id="anthropicModel" name="anthropicModel" value="claude-3-5-haiku-20241022" required>
+          <label for="anthropicApiKey">API key</label>
+          <input id="anthropicApiKey" name="anthropicApiKey" type="password" autocomplete="off">
+        </fieldset>
+        <button type="submit">Save settings</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>
