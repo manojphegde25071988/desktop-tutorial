@@ -1,0 +1,12 @@
+[
+  { "id": "t01", "input": "Reminder: submit the Q3 budget deck to Priya by March 6, 2027. High priority. Tag it finance and reporting.", "expected": { "priority": "high", "due_date": "2027-03-06", "title_contains": "budget", "tags_include": ["finance", "reporting"] } },
+  { "id": "t02", "input": "Could someone look at the login bug on the iOS app when they get a chance? Not urgent.", "expected": { "priority": "low", "due_date": null, "title_contains": "login", "tags_include": ["ios"] } },
+  { "id": "t03", "input": "Book dentist appointment, nothing urgent, sometime next month.", "expected": { "priority": "low", "due_date": null, "title_contains": "dentist", "tags_include": [] } },
+  { "id": "t04", "input": "URGENT: production outage in the billing service. Page the on-call engineer now.", "expected": { "priority": "high", "due_date": null, "title_contains": "outage", "tags_include": ["billing"] } },
+  { "id": "t05", "input": "Renew passport before 2027-01-31 for the trip to Japan. Medium priority.", "expected": { "priority": "medium", "due_date": "2027-01-31", "title_contains": "passport", "tags_include": ["travel"] } },
+  { "id": "t06", "input": "Write release notes for v2.4 and send them to the docs team by 2027-02-12. Medium priority.", "expected": { "priority": "medium", "due_date": "2027-02-12", "title_contains": "release notes", "tags_include": ["docs"] } },
+  { "id": "t07", "input": "Ask the vendor for a revised SOW. High priority, must be done by 2026-12-19.", "expected": { "priority": "high", "due_date": "2026-12-19", "title_contains": "SOW", "tags_include": ["vendor"] } },
+  { "id": "t08", "input": "Idea: maybe look into a new coffee machine for the office someday.", "expected": { "priority": "low", "due_date": null, "title_contains": "coffee", "tags_include": ["office"] } },
+  { "id": "t09", "input": "Finish backlog grooming for the telecom platform before sprint planning on 2027-01-08. Medium priority. Tags: agile, backlog.", "expected": { "priority": "medium", "due_date": "2027-01-08", "title_contains": "backlog", "tags_include": ["agile", "backlog"] } },
+  { "id": "t10", "input": "Call the insurance company about the claim. It's high priority, deadline January 15, 2027.", "expected": { "priority": "high", "due_date": "2027-01-15", "title_contains": "claim", "tags_include": ["insurance"] } }
+]

@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>LLM JSON Streamer</title>
+  <style>
+    body { font: 13px/1.4 system-ui, sans-serif; width: 460px; margin: 12px; }
+    label { display: block; margin: 6px 0; }
+    input, select, textarea { width: 100%; box-sizing: border-box; margin-top: 2px; }
+    pre { background: #f5f5f5; padding: 8px; white-space: pre-wrap; max-height: 160px; overflow: auto; }
+    #metrics, #status { color: #555; margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <h3>LLM JSON Streamer</h3>
+  <label>Provider
+    <select id="provider">
+      <option value="gemini">Gemini Flash</option>
+      <option value="anthropic">Claude Haiku</option>
+    </select>
+  </label>
+  <label>Model <input id="model" /></label>
+  <label>API key <input id="key" type="password" placeholder="stored locally" /></label>
+  <button id="save">Save settings</button>
+  <label>Text to extract a task from
+    <textarea id="input" rows="4"></textarea>
+  </label>
+  <button id="run">Run</button>
+  <div id="status"></div>
+  <h4>Live output</h4>
+  <pre id="stream"></pre>
+  <h4>Validated result</h4>
+  <pre id="result"></pre>
+  <div id="metrics"></div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
