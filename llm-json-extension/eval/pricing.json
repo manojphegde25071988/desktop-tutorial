@@ -1,0 +1,4 @@
+{
+  "gemini-2.5-flash": { "inputPerMTok": null, "outputPerMTok": null },
+  "claude-haiku-5-5": { "inputPerMTok": 0.10, "outputPerMTok": 0.50 }
+}
