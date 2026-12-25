@@ -14,6 +14,15 @@
   <button id="fill">Fill this page</button>
   <button id="remember">Remember this page</button>
 </div>
+<div class="actions" style="margin-top: 8px">
+  <button id="smart">Smart fill (Claude Haiku)</button>
+</div>
 <p id="status" role="status"></p>
+<pre id="stream" style="white-space: pre-wrap; overflow-wrap: anywhere; max-height: 100px; overflow-y: auto"></pre>
 <ul id="list"></ul>
-<script src="popup.js"></script>
+<details>
+  <summary>Claude API key</summary>
+  <input id="key" type="password" placeholder="sk-ant-..." style="width: 100%">
+  <small>Stored unencrypted in this Chrome profile.</small>
+</details>
+<script type="module" src="popup.js"></script>

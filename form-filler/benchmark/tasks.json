@@ -1,0 +1,7 @@
+[
+  { "id": "synonyms", "fields": ["Given name", "Surname", "Contact number"], "answers": ["First Name", "Last name", "Mobile", "Email"], "expected": [[0,0],[1,1],[2,2]] },
+  { "id": "address", "fields": ["Postal code", "Town", "Nation"], "answers": ["City", "Country", "PIN code"], "expected": [[0,2],[1,0],[2,1]] },
+  { "id": "german", "fields": ["Vorname", "E-Mail-Adresse", "Geburtsdatum"], "answers": ["Date of birth", "Email", "First name"], "expected": [[0,2],[1,1],[2,0]] },
+  { "id": "job", "fields": ["Current employer", "Role title", "Favourite colour"], "answers": ["Company", "Designation", "City"], "expected": [[0,0],[1,1]] },
+  { "id": "traps", "fields": ["Emergency contact name", "Referrer's email", "Your e-mail"], "answers": ["Full name", "Email"], "expected": [[2,1]] }
+]

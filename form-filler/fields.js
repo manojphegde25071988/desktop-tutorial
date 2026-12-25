@@ -58,6 +58,18 @@
     return found;
   }
 
+  // Empty fields that no saved answer matches by name: the ones worth asking Claude about.
+  function blanks(saved) {
+    const found = new Map();
+    for (const el of fields()) {
+      const keys = aliases(el);
+      const empty = el.tagName === 'SELECT' ? el.selectedIndex <= 0 : el.type === 'radio' ? !el.checked : !el.value;
+      if (!empty || !keys.length || saved.some((s) => s.keys.some((k) => keys.includes(k)))) continue;
+      found.set(keys[0], { key: keys[0], title: (labelOf(el) || el.name).replace(/\s+/g, ' ').replace(/[\s*:]+$/, '').trim() });
+    }
+    return [...found.values()];
+  }
+
   // Set through the native setter so React and friends notice the change.
   function setValue(el, value) {
     Object.getOwnPropertyDescriptor(Object.getPrototypeOf(el), 'value').set.call(el, value);
@@ -97,5 +109,5 @@
     return count;
   }
 
-  globalThis.fillItIn = { read, fill };
+  globalThis.fillItIn = { read, blanks, fill };
 })();
