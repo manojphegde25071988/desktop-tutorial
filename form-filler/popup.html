@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { width: 300px; margin: 12px; font: 13px system-ui, sans-serif; }
+  button { cursor: pointer; }
+  .actions { display: flex; gap: 8px; }
+  .actions button { flex: 1; padding: 8px; }
+  ul { list-style: none; padding: 0; max-height: 280px; overflow-y: auto; }
+  li { display: flex; gap: 8px; align-items: center; padding: 4px 0; border-top: 1px solid #ddd; }
+  li span { flex: 1; overflow-wrap: anywhere; }
+  small { display: block; color: #666; }
+</style>
+<div class="actions">
+  <button id="fill">Fill this page</button>
+  <button id="remember">Remember this page</button>
+</div>
+<p id="status" role="status"></p>
+<ul id="list"></ul>
+<script src="popup.js"></script>
