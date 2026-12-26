@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Rate Watch Agent",
+  "version": "1.0.0",
+  "description": "An agent that looks up exchange rates, calculates, and watches for your target rate.",
+  "permissions": ["storage", "alarms", "notifications"],
+  "host_permissions": ["https://api.anthropic.com/*", "https://api.frankfurter.dev/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html" }
+}
